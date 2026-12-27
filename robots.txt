@@ -30,4 +30,4 @@ Allow: /
 
 Sitemap: https://gwangjin.hprinter.co.kr/sitemap.xml
 
-#DaumWebMasterTool:89a3630fec77ec81cbf678954279cc2e2278d532b5ef412963ecb3053b647f09:tFsbpNcZkEJRqRenoF3lVg==
+#DaumWebMasterTool:af708637f1b52a28db4447cae1ab95b643fa68ca69e152bca00e13327e26621f:tFsbpNcZkEJRqRenoF3lVg==
